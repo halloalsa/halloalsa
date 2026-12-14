@@ -34,7 +34,7 @@ Figma, Canva, ibisPaint X
 
 **Web Development and Database**
 
-Visual Studio Code, MySQL
+Visual Studio Code, NetBeans, MySQL
 
 **3D Design and Interactive Development**
 
@@ -65,10 +65,6 @@ Studying immersive technologies and the development of interactive experiences i
 **Geoinformatics**
 
 Learning about geographic information systems, spatial data, and the application of technology in geographical analysis.
-
-**Cryptography**
-
-Exploring information security concepts and cryptographic techniques for protecting digital information.
 
 ## Academic Projects
 
